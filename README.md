@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mohammed Uwais
 
-🎓 AI & Data Science Student
+🎓 Artificial Intelligence & Data Science Student
 
 💡 Aspiring AI & ML Engineer and  Software Engineer
 
@@ -24,7 +24,7 @@ D → Development Journey 🚀
 
 🏆 Featured Projects
 
-* ♟️ Chess Game (Strongest Completed Project)
+* ♟️ Chess Game
 * 🤖 AI Voice Assistant (In Development)
 * 📧 Gmail OTP Verification System
 * 🧩 Sudoku Solver using OpenCV
